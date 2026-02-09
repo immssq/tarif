@@ -1,0 +1,5 @@
+{
+    "require-dev": {
+        "tanmuhittin/laravel-google-translate": "^1.0"
+    }
+}
